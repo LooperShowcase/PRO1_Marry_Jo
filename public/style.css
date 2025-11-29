@@ -1,0 +1,44 @@
+/* General body styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #b889fe 0%, #630061 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Style for the user info container */
+#user {
+  background-color: rgba(206, 48, 255, 0.9);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+#user:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading styles */
+#user h1 {
+  margin: 15px 0;
+  font-size: 1.5rem;
+  color: #8800ff;
+}
+
+/* Output paragraph styling */
+#output {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  color: #fff;
+}

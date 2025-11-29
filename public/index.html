@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body>
+    <p id="output"></p>
+    <div id="user"></div>
+    <script>
+      //GET JSON from our Node.js endpoint
+      fetch("/api/user")
+        .then((res) => res.json())
+        .then((data) => {
+          //Show it on the page
+          document.getElementById("user").innerHTML = `
+            <h1> name: ${data.name} </h1>
+             <h1> email: ${data.email} </h1>
+              <h1> age: ${data.age} </h1>
+               <h1> city: ${data.city} </h1>
+               `;
+        })
+        .catch((error) => {
+          document.getElementById("user").innerHTML = "Error loading data";
+          console.error("Error:", error);
+        });
+    </script>
+  </body>
+</html>
